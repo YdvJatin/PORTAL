@@ -1,0 +1,37 @@
+version: '3.9'
+
+# Development override - use with: docker-compose -f docker-compose.yml -f docker-compose.override.yml up
+
+services:
+  backend:
+    environment:
+      NODE_ENV: development
+    volumes:
+      - ./Backend:/app
+      - /app/node_modules
+      - /app/dist
+    command: npm run dev
+
+  frontend:
+    environment:
+      REACT_APP_ENV: development
+    volumes:
+      - ./Frontend/src:/app/src
+      - ./Frontend/public:/app/public
+      - ./Frontend/tsconfig.json:/app/tsconfig.json
+    # For development, you might want to use node instead of production nginx build
+    # Uncomment below to use development node server instead
+    # command: npm start
+
+  mongodb:
+    ports:
+      - "27017:27017"
+    environment:
+      # Simplified for development - no auth required
+      MONGO_INITDB_ROOT_USERNAME: ''
+      MONGO_INITDB_ROOT_PASSWORD: ''
+
+  nginx:
+    # Disable nginx in development - use individual services
+    profiles:
+      - production

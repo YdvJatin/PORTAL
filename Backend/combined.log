@@ -1,0 +1,13 @@
+{"level":"info","message":"Server running on port 5000","service":"job-portal-api","timestamp":"2026-04-07 01:52:11"}
+{"level":"info","message":"MongoDB connected","service":"job-portal-api","timestamp":"2026-04-07 01:52:11"}
+{"level":"info","message":"POST /api/auth/register","service":"job-portal-api","timestamp":"2026-04-07 01:58:12"}
+{"level":"info","message":"GET /api/auth/me","service":"job-portal-api","timestamp":"2026-04-07 01:58:12"}
+{"level":"info","message":"GET /api/auth/me","service":"job-portal-api","timestamp":"2026-04-07 01:58:12"}
+{"level":"info","message":"GET /api/auth/me","service":"job-portal-api","timestamp":"2026-04-07 01:58:27"}
+{"level":"info","message":"GET /api/auth/me","service":"job-portal-api","timestamp":"2026-04-07 01:58:27"}
+{"level":"info","message":"GET /api/jobs","service":"job-portal-api","timestamp":"2026-04-07 01:58:32"}
+{"level":"info","message":"GET /api/jobs","service":"job-portal-api","timestamp":"2026-04-07 01:58:32"}
+{"level":"info","message":"GET /api/auth/me","service":"job-portal-api","timestamp":"2026-04-07 01:58:38"}
+{"level":"info","message":"GET /api/auth/me","service":"job-portal-api","timestamp":"2026-04-07 01:58:38"}
+{"level":"info","message":"GET /api/jobs","service":"job-portal-api","timestamp":"2026-04-07 02:10:31"}
+{"level":"info","message":"GET /api/jobs","service":"job-portal-api","timestamp":"2026-04-07 02:10:31"}

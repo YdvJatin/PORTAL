@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Animations */
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 1s ease-in;
+  }
+  .animate-fade-in-slow {
+    animation: fadeIn 2s ease-in;
+  }
+  .animate-fade-in-up {
+    animation: fadeInUp 1s ease-in;
+  }
+  .animate-slide-down {
+    animation: slideDown 0.7s cubic-bezier(0.4,0,0.2,1);
+  }
+  .animate-pop {
+    animation: pop 0.4s cubic-bezier(0.4,0,0.2,1);
+  }
+}
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes pop {
+  0% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+
+/* Dark mode support */
+html.dark {
+  --tw-bg-opacity: 1;
+  background-color: #181848;
+}
+body.dark, html.dark body {
+  background-color: #181848;
+  color: #d3dad9;
+}
